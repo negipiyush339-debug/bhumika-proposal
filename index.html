@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bhumi Ji ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ display:flex;align-items:center;justify-content:center;
+ padding:20px;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#ffd6e7,#fff0f5,#fbd1e5);
+ color:#743c57;text-align:center;overflow:hidden;
+}
+.card{
+ background:#ffffffeb;
+ width:100%;max-width:440px;
+ padding:35px 23px;border-radius:28px;
+ box-shadow:0 15px 50px #bd5d8240;
+ position:relative;z-index:2;
+}
+.flower{font-size:35px}
+h1{color:#d94e85;font-size:32px}
+h2{font-size:22px;line-height:1.5}
+p{font-size:17px;line-height:1.8}
+button{
+ border:0;border-radius:30px;padding:14px 23px;
+ margin:8px;font-size:16px;font-weight:bold;
+ cursor:pointer;
+}
+.yes{background:#e6538c;color:white}
+.wait{background:#ffe0ed;color:#a13e68}
+#answer{color:#d3427d;font-weight:bold;min-height:55px}
+.heart{
+ position:fixed;bottom:-30px;
+ animation:up 8s linear infinite;z-index:1;
+}
+@keyframes up{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="flower">🌷 💗 🌷</div>
+<p>Something special for you...</p>
+<h1>Dear Bhumi Ji ❤️</h1>
+<h2>Ek baat dil se kehni thi...</h2>
+<p>
+Pata nahi kab aur kaise, lekin tumse baat karna
+meri favourite cheezon mein se ek ban gaya hai. 😊
+</p>
+<p>
+Tumhari baatein, tumhara nature aur tumhari
+chhoti-chhoti shararatein mujhe bahut achhi lagti hain.
+</p>
+<p>
+Main nahi jaanta future mein kya hoga,
+lekin ek khoobsurat shuruaat tumhare saath karna chahta hoon.
+</p>
+<h2>Kya tum mere saath ek khoobsurat story shuru karna chahogi? 🥹❤️</h2>
+<button class="yes" onclick="yes()">Haan ❤️</button>
+<button class="wait" onclick="later()">Mujhe thoda waqt chahiye 🌸</button>
+<div id="answer"></div>
+<p style="font-size:13px;color:#b47b96">
+Made with a little courage and lots of feelings ✨
+</p>
+</div>
+<script>
+function yes(){
+ document.getElementById('answer').innerHTML=
+ 'Aaj ka din mere liye special ho gaya! ❤️🌹 Thank you, Bhumi Ji!';
+}
+function later(){
+ document.getElementById('answer').innerHTML=
+ 'Bilkul, aaram se sochna. Tumhara jawab mere liye important hai. 🌸';
+}
+for(let i=0;i<16;i++){
+ let h=document.createElement('div');
+ h.className='heart';
+ h.innerHTML=['❤️','💕','🌸','💗'][i%4];
+ h.style.left=Math.random()*100+'%';
+ h.style.animationDelay=Math.random()*8+'s';
+ h.style.fontSize=(15+Math.random()*20)+'px';
+ document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
